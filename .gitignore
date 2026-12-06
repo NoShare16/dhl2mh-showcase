@@ -1,0 +1,27 @@
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Test fixtures contain real order data (PII) — kept locally, never committed.
+# History was scrubbed (git filter-repo); the files exist only on dev machines.
+tests/fixtures/*.json
+tests/fixtures/*.xml
+
+# DHL-Herstellerdokumentation und Referenz-XMLs — lokal, nicht ins Repo.
+docs/dhl/
+
+# Archivierte DHL-Acknowledgements (consume-once, Rohantworten).
+var/
